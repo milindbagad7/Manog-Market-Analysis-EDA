@@ -111,10 +111,4 @@ one who can **collect, clean, analyze, and interpret** data independently.
 
 ---
 
-## 📂 Notebook & Code
-All code, analysis, and visualizations can be found inside:
-- `Web_Scraping_Project.ipynb`
-- `mango_market_data.csv`
-
----
 
